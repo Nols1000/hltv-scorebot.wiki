@@ -1,5 +1,6 @@
+# HLTV Scorebot Protocol
+
 ## Description
-TODO
 
 ## Socket.IO
 
@@ -283,4 +284,9 @@ socket.on('log', function() {
 	"tScore":"8"
 }
 ```
+
+## Implementations
+
+- [[Node] HLTV-Scorebot](https://github.com/Nols1000/hltv-scorebot)
+- [Browser] HLTV-Scorebot (coming soon)
 
