@@ -4,4 +4,4 @@
     - [Browser]()
 - [Protocols]()
     - [HLTV Scorebot Protocol](https://github.com/Nols1000/hltv-scorebot/wiki/HLTV-Scorebot-Protocol)
-    - [HLTV Scorebot Record]()
+    - [HLTV Scorebot Record](https://github.com/Nols1000/hltv-scorebot/wiki/HLTV-Scorebot-Record)
