@@ -16,6 +16,11 @@
 
 ***
 
+## Protocol
+- [HLTV Scorebot Protocol](https://github.com/Nols1000/hltv-scorebot/wiki/HLTV-Scorebot-Protocol)
+
+***
+
 ## Development Helper
 - [How to use it](https://github.com/Nols1000/hltv-scorebot/wiki/Recorder-and-Server#how-to-use-it)
 - [Share your records](https://github.com/Nols1000/hltv-scorebot/wiki/Recorder-and-Server#share-youre-records)
