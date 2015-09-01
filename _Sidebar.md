@@ -1,4 +1,4 @@
-- [Home](https://github.com/Nols1000/hltv-scorebot/wiki)
+- [Overview](https://github.com/Nols1000/hltv-scorebot/wiki)
 - [Implementations]()
     - [Node](https://github.com/Nols1000/hltv-scorebot/wiki/Node)
     - [Browser]()
